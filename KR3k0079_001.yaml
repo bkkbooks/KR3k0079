@@ -1,8 +1,8 @@
 canonical_identifier: bkk:krp/KR3k0079/chant/v1/juan/1
 seq: 1
 front:
-  text: 編珠原序編珠原序帝在江都日好為雜詠及新體詩偶緣屬思顧謂侍讀學士曰今經籍浩汗子史恢博朕每繁閱覽欲其故實簡者易為比風爰命微臣編錄得窺書囿故目之曰編珠其朱書者故實墨書者正義時大業七年正月奉敕撰進勒成四卷著作佐郎兼散騎侍郎臣杜公膽謹序
-  hash: sha256:692d375a1b147d7746718800c4f7a427d0444cfc44c936b9d9d8ae01454778a6
+  text: 編珠原序編珠原序帝在江都日好為雜詠及新體詩偶緣屬思顧謂侍讀學士曰今經籍浩汗子史恢博朕每繁閲覽欲其故實簡者易為比風爰命微臣編録得窺書囿故目之曰編珠其朱書者故實墨書者正義時大業七年正月奉敕撰進勒成四卷著作佐郎兼散騎侍郎臣杜公膽謹序
+  hash: sha256:eafc5996661f1893bdaecf31bbd5f1e560b07fa011ae93e8bcf61498b7b2c4cb
   markers:
   - {type: 'tls:head', offset: 0, content: '', id: KR3k0079_CHANT_001-1a.1-h}
 body:
@@ -15,4 +15,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3k0079.xml
-hash: sha256:80706d2b9572fb32b30e1858133f3d8a60d39f7c3e120f0b894d7505ae3e6d8c
+hash: sha256:3214ecfba5aa8dce1e774ca6459650288426215d6b62cf5976a39870c2156751
